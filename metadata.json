@@ -1,0 +1,6 @@
+{
+  "name": "Siuuu! CR7 Celebration",
+  "description": "App para celebrar el mítico grito SIUUU de Cristiano Ronaldo con efectos visuales dinámicos, luces, partículas y efectos de sonido.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
